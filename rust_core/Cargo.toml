@@ -1,0 +1,17 @@
+[package]
+name = "rust_core"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["staticlib", "cdylib"]
+name = "rust_core"
+
+[dependencies]
+rusqlite = { version = "0.40.2", features = ["bundled"] }
+uniffi = { version = "0.32.0", features = ["cli"] }
+thiserror = "1.0"
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "uniffi-bindgen.rs"

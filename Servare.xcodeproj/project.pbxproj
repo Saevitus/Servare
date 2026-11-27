@@ -1,0 +1,1177 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A426F0F067D34DAB9CF9B385 /* ServareKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BBD4EF933035846A00F7DA3A /* ServareKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB24B863304B5362001D79CB /* ServareCore in Frameworks */ = {isa = PBXBuildFile; productRef = BB24B862304B5362001D79CB /* ServareCore */; };
+		BB24B865304B5366001D79CB /* KeyboardKit in Frameworks */ = {isa = PBXBuildFile; productRef = BB24B864304B5366001D79CB /* KeyboardKit */; };
+		BB24B890304B57E3001D79CB /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BBEBEEF930340EA7007670F3 /* UserNotifications.framework */; };
+		BB24B891304B57E3001D79CB /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BBEBEEFB30340EA7007670F3 /* UserNotificationsUI.framework */; };
+		BB24B89B304B57E3001D79CB /* ServareNotification.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BB24B88F304B57E3001D79CB /* ServareNotification.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB24B8B4304B5800001D79CB /* ServareShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BB24B8AA304B5800001D79CB /* ServareShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB24B8BD304B5804001D79CB /* ServareCore in Frameworks */ = {isa = PBXBuildFile; productRef = BB24B8BC304B5804001D79CB /* ServareCore */; };
+		BBD4EF9F303584BF00F7DA3A /* ServareCore in Frameworks */ = {isa = PBXBuildFile; productRef = BBD4EF9E303584BF00F7DA3A /* ServareCore */; };
+		BBD4EFA2303584CC00F7DA3A /* KeyboardKit in Frameworks */ = {isa = PBXBuildFile; productRef = BBD4EFA1303584CC00F7DA3A /* KeyboardKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8AC19EBD39D94C67BC8B0FB1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BBEBD26A3033E51A007670F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BBD4EF923035846A00F7DA3A;
+			remoteInfo = "ServāreKeyboard";
+		};
+		BB24B899304B57E3001D79CB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BBEBD26A3033E51A007670F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB24B88E304B57E3001D79CB;
+			remoteInfo = "ServāreNotification";
+		};
+		BB24B8B2304B5800001D79CB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BBEBD26A3033E51A007670F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB24B8A9304B5800001D79CB;
+			remoteInfo = "ServāreShare";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BB24B8A0304B57E3001D79CB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BB24B8B4304B5800001D79CB /* ServareShare.appex in Embed Foundation Extensions */,
+				BB24B89B304B57E3001D79CB /* ServareNotification.appex in Embed Foundation Extensions */,
+				A426F0F067D34DAB9CF9B385 /* ServareKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BB24B82D304B5335001D79CB /* ServareIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ServareIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB24B88F304B57E3001D79CB /* ServareNotification.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ServareNotification.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB24B8AA304B5800001D79CB /* ServareShare.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ServareShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBBC094930B4967B00A71D48 /* ServareMacOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ServareMacOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBD4EF933035846A00F7DA3A /* ServareKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ServareKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBEBEEF930340EA7007670F3 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		BBEBEEFB30340EA7007670F3 /* UserNotificationsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotificationsUI.framework; path = System/Library/Frameworks/UserNotificationsUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BB24B867304B53FE001D79CB /* Exceptions for "ServareIOS" folder in "ServareIOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				ClipboardMediaPreview.swift,
+				ClipboardMonitor.swift,
+				ContentView.swift,
+				History/ClipboardEntryPreview.swift,
+				History/ClipboardEntryType.swift,
+				History/ClipboardHistoryRow.swift,
+				IOSNotificationPreferences.swift,
+				PendingClipboardEvent.swift,
+				ServareIOSApp.swift,
+				ServareShortcuts.swift,
+				Settings/DictionarySettingsView.swift,
+				Settings/KeyboardSettingsView.swift,
+				Settings/LogsView.swift,
+				Settings/SettingsAppearance.swift,
+				SettingsView.swift,
+				Shortcuts/ClearHistoryIntent.swift,
+				Shortcuts/ExtractImageTextIntent.swift,
+				Shortcuts/FindItemsIntent.swift,
+				Shortcuts/PendingClipboardIntents.swift,
+				Shortcuts/SaveClipboardIntent.swift,
+				Shortcuts/SaveItemIntent.swift,
+				Shortcuts/ShortcutClipboardStore.swift,
+				Shortcuts/ShortcutError.swift,
+			);
+			target = BB24B82C304B5335001D79CB /* ServareIOS */;
+		};
+		BBBC099230B5604D00A71D48 /* Exceptions for "ServareIOS" folder in "ServareKeyboard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Extensions/ServareKeyboard/KeyboardViewController.swift,
+				Extensions/ServareKeyboard/Typing/KeyboardArithmetic.swift,
+				Extensions/ServareKeyboard/Typing/KeyboardAutocomplete.swift,
+				Extensions/ServareKeyboard/Typing/KeyboardClipboardList.swift,
+				Extensions/ServareKeyboard/Typing/KeyboardClipboardPanel.swift,
+				Extensions/ServareKeyboard/Typing/KeyboardSuggestionState.swift,
+				Extensions/ServareKeyboard/Typing/KeyboardTypingActions.swift,
+				Extensions/ServareKeyboard/Typing/KeyboardTypingBehavior.swift,
+				Extensions/ServareKeyboard/Typing/KeyboardTypingPreferences.swift,
+				Extensions/ServareKeyboard/Typing/TypingKeyboardView.swift,
+			);
+			target = BBD4EF923035846A00F7DA3A /* ServareKeyboard */;
+		};
+		BBBC09B930B563BF00A71D48 /* Exceptions for "ServareIOS" folder in "ServareNotification" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"/Localized: Extensions/ServareNotification/MainInterface.storyboard",
+				Extensions/ServareNotification/NotificationViewController.swift,
+			);
+			target = BB24B88E304B57E3001D79CB /* ServareNotification */;
+		};
+		BBBC09BB30B563DB00A71D48 /* Exceptions for "ServareIOS" folder in "ServareShare" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"/Localized: Extensions/ServareShare/MainInterface.storyboard",
+				Extensions/ServareShare/ShareViewController.swift,
+			);
+			target = BB24B8A9304B5800001D79CB /* ServareShare */;
+		};
+		BBBC09FC30B5851A00A71D48 /* Exceptions for "ServareIOS" folder in "ServareMacOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Shortcuts/ClearHistoryIntent.swift,
+				Shortcuts/ExtractImageTextIntent.swift,
+				Shortcuts/FindItemsIntent.swift,
+				Shortcuts/PendingClipboardIntents.swift,
+				Shortcuts/SaveClipboardIntent.swift,
+				Shortcuts/SaveItemIntent.swift,
+				Shortcuts/ShortcutClipboardStore.swift,
+				Shortcuts/ShortcutError.swift,
+			);
+			target = BBBC094830B4967B00A71D48 /* ServareMacOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BBBC094A30B4967B00A71D48 /* ServareMacOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ServareMacOS;
+			sourceTree = "<group>";
+		};
+		BBEBD2743033E51A007670F3 /* ServareIOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BBBC099230B5604D00A71D48 /* Exceptions for "ServareIOS" folder in "ServareKeyboard" target */,
+				BB24B867304B53FE001D79CB /* Exceptions for "ServareIOS" folder in "ServareIOS" target */,
+				BBBC09B930B563BF00A71D48 /* Exceptions for "ServareIOS" folder in "ServareNotification" target */,
+				BBBC09BB30B563DB00A71D48 /* Exceptions for "ServareIOS" folder in "ServareShare" target */,
+				BBBC09FC30B5851A00A71D48 /* Exceptions for "ServareIOS" folder in "ServareMacOS" target */,
+			);
+			path = ServareIOS;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BB24B82A304B5335001D79CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB24B865304B5366001D79CB /* KeyboardKit in Frameworks */,
+				BB24B863304B5362001D79CB /* ServareCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB24B88C304B57E3001D79CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB24B891304B57E3001D79CB /* UserNotificationsUI.framework in Frameworks */,
+				BB24B890304B57E3001D79CB /* UserNotifications.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB24B8A7304B5800001D79CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB24B8BD304B5804001D79CB /* ServareCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBBC094630B4967B00A71D48 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBD4EF903035846A00F7DA3A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBD4EFA2303584CC00F7DA3A /* KeyboardKit in Frameworks */,
+				BBD4EF9F303584BF00F7DA3A /* ServareCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BBEBD2693033E51A007670F3 = {
+			isa = PBXGroup;
+			children = (
+				BBEBD2743033E51A007670F3 /* ServareIOS */,
+				BBBC094A30B4967B00A71D48 /* ServareMacOS */,
+				BBEBD2A23033F59C007670F3 /* Frameworks */,
+				BBEBD2733033E51A007670F3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BBEBD2733033E51A007670F3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BBD4EF933035846A00F7DA3A /* ServareKeyboard.appex */,
+				BB24B82D304B5335001D79CB /* ServareIOS.app */,
+				BB24B88F304B57E3001D79CB /* ServareNotification.appex */,
+				BB24B8AA304B5800001D79CB /* ServareShare.appex */,
+				BBBC094930B4967B00A71D48 /* ServareMacOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BBEBD2A23033F59C007670F3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BBEBEEF930340EA7007670F3 /* UserNotifications.framework */,
+				BBEBEEFB30340EA7007670F3 /* UserNotificationsUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BB24B82C304B5335001D79CB /* ServareIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB24B850304B5337001D79CB /* Build configuration list for PBXNativeTarget "ServāreIOS" */;
+			buildPhases = (
+				BB24B829304B5335001D79CB /* Sources */,
+				BB24B82A304B5335001D79CB /* Frameworks */,
+				BB24B82B304B5335001D79CB /* Resources */,
+				BB24B8A0304B57E3001D79CB /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BB24B89A304B57E3001D79CB /* PBXTargetDependency */,
+				BB24B8B3304B5800001D79CB /* PBXTargetDependency */,
+				1CB47DDD82754D9B919D130E /* PBXTargetDependency */,
+			);
+			name = "ServāreIOS";
+			packageProductDependencies = (
+				BB24B862304B5362001D79CB /* ServareCore */,
+				BB24B864304B5366001D79CB /* KeyboardKit */,
+			);
+			productName = ServareIOS;
+			productReference = BB24B82D304B5335001D79CB /* ServareIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB24B88E304B57E3001D79CB /* ServareNotification */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB24B89C304B57E3001D79CB /* Build configuration list for PBXNativeTarget "ServāreNotification" */;
+			buildPhases = (
+				BB24B88B304B57E3001D79CB /* Sources */,
+				BB24B88C304B57E3001D79CB /* Frameworks */,
+				BB24B88D304B57E3001D79CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ServāreNotification";
+			productName = ServareNotification;
+			productReference = BB24B88F304B57E3001D79CB /* ServareNotification.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		BB24B8A9304B5800001D79CB /* ServareShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB24B8B5304B5800001D79CB /* Build configuration list for PBXNativeTarget "ServāreShare" */;
+			buildPhases = (
+				BB24B8A6304B5800001D79CB /* Sources */,
+				BB24B8A7304B5800001D79CB /* Frameworks */,
+				BB24B8A8304B5800001D79CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ServāreShare";
+			packageProductDependencies = (
+				BB24B8BC304B5804001D79CB /* ServareCore */,
+			);
+			productName = ServareShare;
+			productReference = BB24B8AA304B5800001D79CB /* ServareShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		BBBC094830B4967B00A71D48 /* ServareMacOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBBC095330B4967C00A71D48 /* Build configuration list for PBXNativeTarget "ServāreMacOS" */;
+			buildPhases = (
+				BBBC094530B4967B00A71D48 /* Sources */,
+				BBBC094630B4967B00A71D48 /* Frameworks */,
+				BBBC094730B4967B00A71D48 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BBBC094A30B4967B00A71D48 /* ServareMacOS */,
+			);
+			name = "ServāreMacOS";
+			packageProductDependencies = (
+			);
+			productName = ServareMacOS;
+			productReference = BBBC094930B4967B00A71D48 /* ServareMacOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BBD4EF923035846A00F7DA3A /* ServareKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBD4EF993035846A00F7DA3A /* Build configuration list for PBXNativeTarget "ServāreKeyboard" */;
+			buildPhases = (
+				BBD4EF8F3035846A00F7DA3A /* Sources */,
+				BBD4EF903035846A00F7DA3A /* Frameworks */,
+				BBD4EF913035846A00F7DA3A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ServāreKeyboard";
+			packageProductDependencies = (
+				BBD4EF9E303584BF00F7DA3A /* ServareCore */,
+				BBD4EFA1303584CC00F7DA3A /* KeyboardKit */,
+			);
+			productName = ServareKeyboard;
+			productReference = BBD4EF933035846A00F7DA3A /* ServareKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BBEBD26A3033E51A007670F3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				KnownAssetTags = (
+					New,
+					"New-1",
+				);
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					BB24B82C304B5335001D79CB = {
+						CreatedOnToolsVersion = 26.6;
+						DevelopmentTeam = DBJ5TD59FK;
+						ProvisioningStyle = Automatic;
+					};
+					BB24B88E304B57E3001D79CB = {
+						CreatedOnToolsVersion = 26.6;
+						DevelopmentTeam = DBJ5TD59FK;
+						ProvisioningStyle = Automatic;
+					};
+					BB24B8A9304B5800001D79CB = {
+						CreatedOnToolsVersion = 26.6;
+						DevelopmentTeam = DBJ5TD59FK;
+						ProvisioningStyle = Automatic;
+					};
+					BBBC094830B4967B00A71D48 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					BBD4EF923035846A00F7DA3A = {
+						CreatedOnToolsVersion = 26.6;
+						DevelopmentTeam = DBJ5TD59FK;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = BBEBD26D3033E51A007670F3 /* Build configuration list for PBXProject "Servare" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BBEBD2693033E51A007670F3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BBD4EF9D303584BF00F7DA3A /* XCLocalSwiftPackageReference "ServareCore" */,
+				BBD4EFA0303584CC00F7DA3A /* XCRemoteSwiftPackageReference "KeyboardKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BBEBD2733033E51A007670F3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BBD4EF923035846A00F7DA3A /* ServareKeyboard */,
+				BB24B82C304B5335001D79CB /* ServareIOS */,
+				BB24B88E304B57E3001D79CB /* ServareNotification */,
+				BB24B8A9304B5800001D79CB /* ServareShare */,
+				BBBC094830B4967B00A71D48 /* ServareMacOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BB24B82B304B5335001D79CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB24B88D304B57E3001D79CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB24B8A8304B5800001D79CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBBC094730B4967B00A71D48 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBD4EF913035846A00F7DA3A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BB24B829304B5335001D79CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB24B88B304B57E3001D79CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB24B8A6304B5800001D79CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBBC094530B4967B00A71D48 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBD4EF8F3035846A00F7DA3A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1CB47DDD82754D9B919D130E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BBD4EF923035846A00F7DA3A /* ServareKeyboard */;
+			targetProxy = 8AC19EBD39D94C67BC8B0FB1 /* PBXContainerItemProxy */;
+		};
+		BB24B89A304B57E3001D79CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB24B88E304B57E3001D79CB /* ServareNotification */;
+			targetProxy = BB24B899304B57E3001D79CB /* PBXContainerItemProxy */;
+		};
+		BB24B8B3304B5800001D79CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB24B8A9304B5800001D79CB /* ServareShare */;
+			targetProxy = BB24B8B2304B5800001D79CB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BB24B851304B5337001D79CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ServareIOS/Servare.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ServareIOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save images from your clipboard history to Photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it";
+				PRODUCT_MODULE_NAME = "ServāreIOS";
+				PRODUCT_NAME = ServareIOS;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB24B852304B5337001D79CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ServareIOS/Servare.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ServareIOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save images from your clipboard history to Photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it";
+				PRODUCT_MODULE_NAME = "ServāreIOS";
+				PRODUCT_NAME = ServareIOS;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB24B89D304B57E3001D79CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareNotification/ServareNotification.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ServareIOS/Extensions/ServareNotification/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre Notifications";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItNotification";
+				PRODUCT_MODULE_NAME = "ServāreNotification";
+				PRODUCT_NAME = ServareNotification;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB24B89E304B57E3001D79CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareNotification/ServareNotification.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ServareIOS/Extensions/ServareNotification/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre Notifications";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItNotification";
+				PRODUCT_MODULE_NAME = "ServāreNotification";
+				PRODUCT_NAME = ServareNotification;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB24B8B6304B5800001D79CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareShare/ServareShare.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ServareIOS/Extensions/ServareShare/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItShare";
+				PRODUCT_MODULE_NAME = "ServāreShare";
+				PRODUCT_NAME = ServareShare;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB24B8B7304B5800001D79CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareShare/ServareShare.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ServareIOS/Extensions/ServareShare/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItShare";
+				PRODUCT_MODULE_NAME = "ServāreShare";
+				PRODUCT_NAME = ServareShare;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BBBC095130B4967C00A71D48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"\"$(SRCROOT)/ServareCore/RustCoreFFI.xcframework/macos-arm64/librust_core.a\"",
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-liconv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = us.saevit.mac;
+				PRODUCT_MODULE_NAME = "ServāreMacOS";
+				PRODUCT_NAME = ServareMacOS;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INCLUDE_PATHS = "$(inherited) \"$(SRCROOT)/ServareCore/RustCoreFFI.xcframework/macos-arm64/Headers\"";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 27.2;
+			};
+			name = Debug;
+		};
+		BBBC095230B4967C00A71D48 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"\"$(SRCROOT)/ServareCore/RustCoreFFI.xcframework/macos-arm64/librust_core.a\"",
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-liconv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = us.saevit.mac;
+				PRODUCT_MODULE_NAME = "ServāreMacOS";
+				PRODUCT_NAME = ServareMacOS;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INCLUDE_PATHS = "$(inherited) \"$(SRCROOT)/ServareCore/RustCoreFFI.xcframework/macos-arm64/Headers\"";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 27.2;
+			};
+			name = Release;
+		};
+		BBD4EF9A3035846A00F7DA3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareKeyboard/ServareKeyboard.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ServareIOS/Extensions/ServareKeyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre Keyboard";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItKeyboard";
+				PRODUCT_MODULE_NAME = "ServāreKeyboard";
+				PRODUCT_NAME = ServareKeyboard;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BBD4EF9B3035846A00F7DA3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareKeyboard/ServareKeyboard.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ServareIOS/Extensions/ServareKeyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Servāre Keyboard";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItKeyboard";
+				PRODUCT_MODULE_NAME = "ServāreKeyboard";
+				PRODUCT_NAME = ServareKeyboard;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BBEBD2963033E51C007670F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMPILATION_CACHE_ENABLE_CACHING = YES;
+				COMPILATION_CACHE_ENABLE_DIAGNOSTIC_REMARKS = YES;
+				COPY_HEADERS_RUN_UNIFDEF = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEBUG_INFORMATION_VERSION = dwarf5;
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MERGEABLE_LIBRARY = NO;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SKIP_MERGEABLE_LIBRARY_BUNDLE_HOOK = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Debug;
+		};
+		BBEBD2973033E51C007670F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMPILATION_CACHE_ENABLE_CACHING = YES;
+				COMPILATION_CACHE_ENABLE_DIAGNOSTIC_REMARKS = YES;
+				COPY_HEADERS_RUN_UNIFDEF = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEBUG_INFORMATION_VERSION = dwarf5;
+				DEVELOPMENT_TEAM = DBJ5TD59FK;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MERGEABLE_LIBRARY = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SKIP_MERGEABLE_LIBRARY_BUNDLE_HOOK = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BB24B850304B5337001D79CB /* Build configuration list for PBXNativeTarget "ServāreIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB24B851304B5337001D79CB /* Debug */,
+				BB24B852304B5337001D79CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB24B89C304B57E3001D79CB /* Build configuration list for PBXNativeTarget "ServāreNotification" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB24B89D304B57E3001D79CB /* Debug */,
+				BB24B89E304B57E3001D79CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB24B8B5304B5800001D79CB /* Build configuration list for PBXNativeTarget "ServāreShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB24B8B6304B5800001D79CB /* Debug */,
+				BB24B8B7304B5800001D79CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBBC095330B4967C00A71D48 /* Build configuration list for PBXNativeTarget "ServāreMacOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBBC095130B4967C00A71D48 /* Debug */,
+				BBBC095230B4967C00A71D48 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBD4EF993035846A00F7DA3A /* Build configuration list for PBXNativeTarget "ServāreKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBD4EF9A3035846A00F7DA3A /* Debug */,
+				BBD4EF9B3035846A00F7DA3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBEBD26D3033E51A007670F3 /* Build configuration list for PBXProject "Servare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBEBD2963033E51C007670F3 /* Debug */,
+				BBEBD2973033E51C007670F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		BBD4EF9D303584BF00F7DA3A /* XCLocalSwiftPackageReference "ServareCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ServareCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BBD4EFA0303584CC00F7DA3A /* XCRemoteSwiftPackageReference "KeyboardKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/KeyboardKit/KeyboardKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BB24B862304B5362001D79CB /* ServareCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BBD4EF9D303584BF00F7DA3A /* XCLocalSwiftPackageReference "ServareCore" */;
+			productName = "ServāreCore";
+		};
+		BB24B864304B5366001D79CB /* KeyboardKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BBD4EFA0303584CC00F7DA3A /* XCRemoteSwiftPackageReference "KeyboardKit" */;
+			productName = KeyboardKit;
+		};
+		BB24B8BC304B5804001D79CB /* ServareCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BBD4EF9D303584BF00F7DA3A /* XCLocalSwiftPackageReference "ServareCore" */;
+			productName = "ServāreCore";
+		};
+		BBD4EF9E303584BF00F7DA3A /* ServareCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = "ServāreCore";
+		};
+		BBD4EFA1303584CC00F7DA3A /* KeyboardKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BBD4EFA0303584CC00F7DA3A /* XCRemoteSwiftPackageReference "KeyboardKit" */;
+			productName = KeyboardKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BBEBD26A3033E51A007670F3 /* Project object */;
+}

@@ -1,0 +1,17 @@
+clipboard sound sources
+
+Paper — “Pencil writing on paper (8 strokes)” by ani_music
+https://freesound.org/people/ani_music/sounds/632475/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+trimmed to 0.015–0.680 seconds, leveled, and faded at the edges.
+
+Snip — “Scissors Cutting” by jon.k.clancy
+https://freesound.org/people/jon.k.clancy/sounds/402937/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+trimmed to 3.020–3.760 seconds, leveled, and faded at the edges.
+
+Both derived from the creators’ high quality preview recordings.
+Knock is an original synthesized sound.
+Soft Knock is a lower-pitched, low-pass filtered variation of Knock.
+
+Soft Tap is an original synthesized, low-pass filtered wooden contact sound.

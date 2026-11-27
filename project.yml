@@ -1,0 +1,125 @@
+name: Servare
+options:
+  bundleIdPrefix: saevitus
+  deploymentTarget:
+    iOS: 17.0
+  developmentLanguage: en
+
+packages:
+  ServāreCore:
+    path: ServareCore
+  KeyboardKit:
+    url: https://github.com/KeyboardKit/KeyboardKit.git
+    version: 10.8.0
+
+targets:
+  ServāreIOS:
+    type: application
+    platform: iOS
+    deploymentTarget: 17.0
+    sources:
+      - path: ServareIOS
+        excludes:
+          - Extensions
+    settings:
+      PRODUCT_NAME: ServareIOS
+      PRODUCT_MODULE_NAME: ServāreIOS
+      CODE_SIGN_STYLE: Automatic
+      DEVELOPMENT_TEAM: DBJ5TD59FK
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_FILE: ServareIOS/Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: saevitus.Saev-it
+      INFOPLIST_KEY_CFBundleDisplayName: Servāre
+      CODE_SIGN_ENTITLEMENTS: ServareIOS/Servare.entitlements
+      ENABLE_PREVIEWS: NO
+      MACH_O_TYPE: mh_execute
+    dependencies:
+      - package: ServāreCore
+      - package: KeyboardKit
+      - target: ServāreKeyboard
+        embed: true
+      - target: ServāreNotification
+        embed: true
+      - target: ServāreShare
+        embed: true
+
+  ServāreKeyboard:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: 17.0
+    sources:
+      - path: ServareIOS/Extensions/ServareKeyboard
+    settings:
+      PRODUCT_NAME: ServareKeyboard
+      PRODUCT_MODULE_NAME: ServāreKeyboard
+      CODE_SIGN_STYLE: Automatic
+      DEVELOPMENT_TEAM: DBJ5TD59FK
+      INFOPLIST_FILE: ServareIOS/Extensions/ServareKeyboard/Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: saevitus.Saev-it.SaevItKeyboard
+      CODE_SIGN_ENTITLEMENTS: ServareIOS/Extensions/ServareKeyboard/ServareKeyboard.entitlements
+      INFOPLIST_KEY_CFBundleDisplayName: Servāre Keyboard
+      ENABLE_PREVIEWS: NO
+    dependencies:
+      - package: ServāreCore
+      - package: KeyboardKit
+
+  ServāreNotification:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: 17.0
+    sources:
+      - path: ServareIOS/Extensions/ServareNotification
+    settings:
+      PRODUCT_NAME: ServareNotification
+      PRODUCT_MODULE_NAME: ServāreNotification
+      CODE_SIGN_STYLE: Automatic
+      DEVELOPMENT_TEAM: DBJ5TD59FK
+      INFOPLIST_FILE: ServareIOS/Extensions/ServareNotification/Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: saevitus.Saev-it.SaevItNotification
+      CODE_SIGN_ENTITLEMENTS: ServareIOS/Extensions/ServareNotification/ServareNotification.entitlements
+      INFOPLIST_KEY_CFBundleDisplayName: Servāre Notifications
+      INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier: com.apple.usernotifications.content-extension
+      ENABLE_PREVIEWS: NO
+
+  ServāreShare:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: 17.0
+    sources:
+      - path: ServareIOS/Extensions/ServareShare
+    settings:
+      PRODUCT_NAME: ServareShare
+      PRODUCT_MODULE_NAME: ServāreShare
+      CODE_SIGN_STYLE: Automatic
+      DEVELOPMENT_TEAM: DBJ5TD59FK
+      INFOPLIST_FILE: ServareIOS/Extensions/ServareShare/Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: saevitus.Saev-it.SaevItShare
+      CODE_SIGN_ENTITLEMENTS: ServareIOS/Extensions/ServareShare/ServareShare.entitlements
+      INFOPLIST_KEY_CFBundleDisplayName: Servāre
+      ENABLE_PREVIEWS: NO
+    dependencies:
+      - package: ServāreCore
+
+  ServāreMacOS:
+    type: application
+    platform: macOS
+    deploymentTarget: 14.0
+    sources:
+      - path: ServareMacOS
+      - path: ServareIOS/Shortcuts
+    settings:
+      PRODUCT_NAME: ServareMacOS
+      PRODUCT_MODULE_NAME: ServāreMacOS
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_IDENTITY: Apple Development
+      DEVELOPMENT_TEAM: DBJ5TD59FK
+      PRODUCT_BUNDLE_IDENTIFIER: us.saevit.mac
+      INFOPLIST_KEY_CFBundleDisplayName: Servāre
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+      INFOPLIST_KEY_LSUIElement: YES
+      ENABLE_APP_SANDBOX: NO
+      SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    dependencies:
+      - framework: ServareCore/RustCoreFFI.xcframework
+        embed: false

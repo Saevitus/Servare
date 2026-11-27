@@ -1,0 +1,1 @@
+../ServareCore/Sources/ServareCore/ClipboardPersistence.swift
