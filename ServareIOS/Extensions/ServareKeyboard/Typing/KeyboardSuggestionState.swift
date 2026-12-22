@@ -6,6 +6,7 @@ import Observation
 final class SuggestionState {
     var suggestions: [AutocompleteSuggestion] = []
     var hasText = false
+    var previewedCharacter: String?
     var clipboardOpen = false
     var clipboardSearch = false
     var clipboardText = ""

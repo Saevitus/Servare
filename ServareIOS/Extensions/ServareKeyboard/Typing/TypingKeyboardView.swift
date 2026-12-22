@@ -1,11 +1,11 @@
 import KeyboardKit
+import QuartzCore
 import ServāreCore
 import SwiftUI
 import UIKit
 
 struct TypingKeyboard: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var displayed: [AutocompleteSuggestion] = []
     @ObservedObject var keyboard: KeyboardContext
     let input: SuggestionState
     let services: KeyboardServices
@@ -14,6 +14,8 @@ struct TypingKeyboard: View {
 
     @AppStorage("kbPredictiveText", store: UserDefaults(suiteName: SharedContainer.suiteName))
     private var predictive = true
+    @AppStorage("kbAnimateSuggestionBar", store: UserDefaults(suiteName: SharedContainer.suiteName))
+    private var animateSuggestionBar = false
     @AppStorage("kbMathResults", store: UserDefaults(suiteName: SharedContainer.suiteName))
     private var math = true
 
@@ -23,14 +25,41 @@ struct TypingKeyboard: View {
         }
     }
 
-    private var showRow: Bool {
+    private var showSuggestionBar: Bool {
+        let type = keyboard.keyboardType
         let hasMath = math && visible.contains { $0.source == "math" }
-        guard !input.clipboardOpen, !input.isSearching,
-            input.hasText
-        else { return false }
+        return !input.isSearching && input.hasText
+            && ((predictive && (type.isAlphabetic || type.isNumericOrSymbolic)) || hasMath)
+    }
 
-        return (predictive && (keyboard.keyboardType.isAlphabetic
-            || keyboard.keyboardType.isNumericOrSymbolic)) || hasMath
+    private var animateSuggestions: Bool {
+        animateSuggestionBar && !reduceMotion
+    }
+
+    private var suggestionRow: some View {
+        let suggestions = visible
+        let row = HStack(spacing: 0) {
+            suggestionSlot(suggestions.first, verbatim: true)
+            suggestionDivider
+            suggestionSlot(suggestions.dropFirst().first)
+            suggestionDivider
+            suggestionSlot(suggestions.dropFirst(2).first)
+        }
+
+        return Group {
+            if animateSuggestions {
+                SuggestionBarFade(content: row, isVisible: showSuggestionBar && !suggestions.isEmpty)
+            } else {
+                row.opacity(showSuggestionBar ? 1 : 0)
+            }
+        }
+        .frame(height: 40)
+        .allowsHitTesting(showSuggestionBar)
+        .accessibilityHidden(!showSuggestionBar)
+        .transaction {
+            $0.animation = nil
+            $0.disablesAnimations = true
+        }
     }
 
     private var layout: KeyboardLayout {
@@ -218,25 +247,11 @@ struct TypingKeyboard: View {
                 clipboardHeader
             }
             if !input.clipboardOpen {
-                // keep the labels until the row finishes collapsing
-                HStack(spacing: 0) {
-                    suggestionSlot(displayed.first, verbatim: true)
-                    suggestionDivider
-                    suggestionSlot(displayed.dropFirst().first)
-                    suggestionDivider
-                    suggestionSlot(displayed.dropFirst(2).first)
-                }
-                .frame(height: 40)
-                .opacity(showRow ? 1 : 0)
-                // leave key clearance when the row collapses
-                .frame(height: showRow ? 40 : 18, alignment: .top)
-                .clipped()
-                .allowsHitTesting(showRow)
-                .accessibilityHidden(!showRow)
-                .animation(
-                    reduceMotion ? .easeOut(duration: 0.12) : .easeInOut(duration: 0.35),
-                    value: showRow)
-
+                suggestionRow
+                    .animation(animateSuggestions ? .easeInOut(duration: 0.2) : nil) { row in
+                        row.frame(height: showSuggestionBar ? 40 : 18, alignment: .top)
+                    }
+                    .clipped()
             }
             if input.clipboardOpen {
                 KeyboardClipboardPanel(
@@ -269,7 +284,13 @@ struct TypingKeyboard: View {
                             key.view
                         }
                     },
-                    buttonView: { $0.view },
+                    buttonView: { key in
+                        key.view.anchorPreference(key: PreviewKeyBounds.self, value: .bounds) { bounds in
+                            guard !KeyboardCharacterPreview.usesKeyboardKitPopup,
+                                  case .character(let character) = key.item.action else { return [:] }
+                            return [character: bounds]
+                        }
+                    },
                     collapsedView: { $0.view },
                     emojiKeyboard: { keyboard in
                         VStack(spacing: 0) {
@@ -282,14 +303,81 @@ struct TypingKeyboard: View {
                 .autocompleteToolbarStyle(.init(height: 0, padding: 0))
                 .transaction { transaction in
                     transaction.animation = nil
+                    if !KeyboardCharacterPreview.usesKeyboardKitPopup {
+                        transaction.disablesAnimations = true
+                    }
                 }
             }
         }
-        .onChange(of: visible, initial: true) { _, suggestions in
-            if !suggestions.isEmpty || showRow {
-                displayed = suggestions
+        .overlayPreferenceValue(PreviewKeyBounds.self) { anchors in
+            GeometryReader { geometry in
+                if let character = input.previewedCharacter, let anchor = anchors[character],
+                   let position = previewPosition(for: geometry[anchor], in: geometry.size) {
+                    Text(verbatim: character)
+                        .font(.system(size: 32))
+                        .foregroundStyle(Color(uiColor: .label))
+                        .frame(width: 44, height: 46)
+                        .background(Color(uiColor: .secondarySystemGroupedBackground),
+                                    in: RoundedRectangle(cornerRadius: 8))
+                        .position(position)
+                }
+            }
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
+            .transaction {
+                $0.animation = nil
+                $0.disablesAnimations = true
             }
         }
+    }
+
+    private func previewPosition(for key: CGRect, in size: CGSize) -> CGPoint? {
+        guard key.midX.isFinite, key.minY.isFinite,
+              size.width.isFinite, size.height.isFinite,
+              size.width >= 44, size.height >= 46 else { return nil }
+        return CGPoint(x: min(max(key.midX, 22), size.width - 22),
+                       y: min(max(key.minY - 23, 23), size.height - 23))
+    }
+}
+
+private struct PreviewKeyBounds: PreferenceKey {
+    static let defaultValue: [String: Anchor<CGRect>] = [:]
+
+    static func reduce(value: inout [String: Anchor<CGRect>], nextValue: () -> [String: Anchor<CGRect>]) {
+        value.merge(nextValue(), uniquingKeysWith: { first, _ in first })
+    }
+}
+
+private struct SuggestionBarFade<Content: View>: UIViewControllerRepresentable {
+    let content: Content
+    let isVisible: Bool
+
+    func makeUIViewController(context: Context) -> UIHostingController<Content> {
+        let controller = UIHostingController(rootView: content)
+        controller.view.backgroundColor = .clear
+        controller.view.layer.opacity = isVisible ? 1 : 0
+        return controller
+    }
+
+    func updateUIViewController(_ controller: UIHostingController<Content>, context: Context) {
+        if isVisible { controller.rootView = content }
+        let layer = controller.view.layer
+        let opacity: Float = isVisible ? 1 : 0
+        guard layer.opacity != opacity else { return }
+
+        let from = layer.presentation()?.opacity ?? layer.opacity
+        CATransaction.begin()
+        CATransaction.setDisableActions(true)
+        layer.opacity = opacity
+        CATransaction.commit()
+
+        // animate the layer's opacity outside the swiftui layout pass
+        let fade = CABasicAnimation(keyPath: "opacity")
+        fade.fromValue = from
+        fade.toValue = opacity
+        fade.duration = 0.2
+        fade.timingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
+        layer.add(fade, forKey: "opacity")
     }
 }
 

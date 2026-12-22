@@ -20,6 +20,8 @@ struct KeyboardSettingsView: View {
     private var kbSound = false
     @AppStorage("kbPredictiveText", store: UserDefaults(suiteName: SharedContainer.suiteName))
     private var kbPredictiveText = true
+    @AppStorage("kbAnimateSuggestionBar", store: UserDefaults(suiteName: SharedContainer.suiteName))
+    private var kbAnimateSuggestionBar = false
     @AppStorage("kbCheckSpelling", store: UserDefaults(suiteName: SharedContainer.suiteName))
     private var kbCheckSpelling = true
     @AppStorage("kbCapsLock", store: UserDefaults(suiteName: SharedContainer.suiteName))
@@ -48,6 +50,7 @@ struct KeyboardSettingsView: View {
                     Toggle("Auto-Capitalization", isOn: $kbAutoCapitalization)
                     Toggle("Auto-Correction", isOn: $kbAutoCorrection)
                     Toggle("Predictive Text", isOn: $kbPredictiveText)
+                    Toggle("Animate Suggestion Bar", isOn: $kbAnimateSuggestionBar)
                     Toggle("Check Spelling", isOn: $kbCheckSpelling)
                     Toggle("Show Math Results", isOn: $kbMathResults)
                     Toggle("Enable Caps Lock", isOn: $kbCapsLock)

@@ -13,7 +13,6 @@ class KeyboardViewController: KeyboardInputViewController {
     private var lastSavedCount: Int?
     private var typing: TypingActions?
     private var lookup: Task<Void, Never>?
-    private var refresh: Task<Void, Never>?
     private let completer = WordSuggestions()
     private let input = SuggestionState()
 
@@ -27,7 +26,7 @@ class KeyboardViewController: KeyboardInputViewController {
         typing = handler
         handler.search = input
         handler.onInput = { [weak self] in
-            self?.refreshSuggestions()
+            self?.performAutocomplete()
         }
         handler.onClipboard = { [weak self] in
             self?.input.emojiSearch = false
@@ -76,16 +75,22 @@ class KeyboardViewController: KeyboardInputViewController {
         pollPasteboard()
     }
 
-    override func viewDidDisappear(_ animated: Bool) {
-        super.viewDidDisappear(animated)
+    override func viewWillDisappear(_ animated: Bool) {
         isActive = false
+        lookup?.cancel()
         poller?.invalidate()
         poller = nil
-        lookup?.cancel()
-        refresh?.cancel()
-        input.suggestions = []
-
         heartbeat.stop()
+        super.viewWillDisappear(animated)
+    }
+
+    override func viewDidDisappear(_ animated: Bool) {
+        super.viewDidDisappear(animated)
+        state.autocompleteContext.suggestionsFromService = []
+        state.autocompleteContext.isLoading = false
+        input.suggestions = []
+        input.hasText = false
+        input.previewedCharacter = nil
     }
 
     override func viewWillSetupInitialKeyboardCase() {
@@ -104,30 +109,25 @@ class KeyboardViewController: KeyboardInputViewController {
     }
 
     override func textDidChangeAsync(_ textInput: UITextInput?) {
-        super.textDidChangeAsync(textInput)
-        applyPrefs()
-        typing?.restoreCase()
-        performAutocomplete()
+        // the host field can disappear before keyboardkit's timer fires
     }
 
     override func textDidChange(_ textInput: UITextInput?) {
         super.textDidChange(textInput)
-        refreshSuggestions()
+        guard isActive else { return }
+        applyPrefs()
+        if Prefs.autoCaps {
+            setKeyboardCase(state.keyboardContext.preferredKeyboardCase)
+        } else {
+            typing?.restoreCase()
+        }
+        tryHandleKeyboardTypeChange()
+        performAutocomplete()
     }
 
     override func selectionDidChange(_ textInput: UITextInput?) {
         super.selectionDidChange(textInput)
-        refreshSuggestions()
-    }
-
-    private func refreshSuggestions() {
-        refresh?.cancel()
-        refresh = Task { @MainActor [weak self] in
-            // wait for the proxy to catch up with the key action
-            await Task.yield()
-            guard !Task.isCancelled else { return }
-            self?.performAutocomplete()
-        }
+        performAutocomplete()
     }
 
     override var isAutocompleteEnabled: Bool {
@@ -137,26 +137,25 @@ class KeyboardViewController: KeyboardInputViewController {
     }
 
     override func performAutocomplete() {
+        guard isActive else { return }
         lookup?.cancel()
-        if isActive {
-            input.hasText = textDocumentProxy.hasText
-        }
+        let proxy = textDocumentProxy
+        input.hasText = proxy.hasText
         let ctx = state.autocompleteContext
         let type = state.keyboardContext.keyboardType
         let supported =
             type.isAlphabetic
             || (Prefs.math && type.isNumericOrSymbolic)
-        guard isActive, !input.isSearching,
-            isAutocompleteEnabled, supported
+        guard !input.isSearching, isAutocompleteEnabled, supported
         else {
             ctx.suggestionsFromService = []
             input.suggestions = []
             ctx.isLoading = false
             return
         }
-        let text = textDocumentProxy.documentContextBeforeInput ?? ""
-        let after = textDocumentProxy.documentContextAfterInput ?? ""
-        let selected = textDocumentProxy.selectedText ?? ""
+        let text = proxy.documentContextBeforeInput ?? ""
+        let after = proxy.documentContextAfterInput ?? ""
+        let selected = proxy.selectedText ?? ""
         let hasSelection = !selected.isEmpty
         let suffix = hasSelection ? "" : SuggestedWordReplacement.wordSuffix(after)
         let selectedWord = selected.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -174,12 +173,7 @@ class KeyboardViewController: KeyboardInputViewController {
             do {
                 let res = try await service.autocomplete(lookupText)
                 try Task.checkCancellation()
-                guard let self,
-                    self.isActive,
-                    (self.textDocumentProxy.documentContextBeforeInput ?? "") == text,
-                    (self.textDocumentProxy.documentContextAfterInput ?? "") == after,
-                    (self.textDocumentProxy.selectedText ?? "") == selected
-                else { return }
+                guard let self, self.isActive else { return }
                 let candidates = res.suggestions.filter {
                     !hasSelection || ($0.source == "servareWord" && $0.additionalInfo["originalWord"] == selectedWord)
                 }
@@ -216,8 +210,9 @@ class KeyboardViewController: KeyboardInputViewController {
                 ctx.lastError = nil
             } catch is CancellationError {
             } catch {
+                guard let self, self.isActive, !Task.isCancelled else { return }
                 ctx.suggestionsFromService = []
-                self?.input.suggestions = []
+                self.input.suggestions = []
                 ctx.isLoading = false
                 ctx.lastError = error
                 SharedLogger.log("[AlphabetKeyboard] Suggestions failed: \(error)")
@@ -240,7 +235,7 @@ class KeyboardViewController: KeyboardInputViewController {
         }
         let enabled = isAutocompleteEnabled
         let correct =
-            Prefs.autocorrect && textDocumentProxy.autocorrectionType != .no
+            isActive && Prefs.autocorrect && textDocumentProxy.autocorrectionType != .no
         let ac = state.autocompleteContext.settings
         // avoid publishing unchanged settings on every keystroke
         if ac.isAutocompleteEnabled != enabled {
@@ -256,9 +251,9 @@ class KeyboardViewController: KeyboardInputViewController {
         if kb.isPredictiveTextEnabled != enabled {
             kb.isPredictiveTextEnabled = enabled
         }
-        if kb.isCharacterPreviewEnabled != Prefs.keyPreview
-        {
-            kb.isCharacterPreviewEnabled = Prefs.keyPreview
+        let showsCharacterPreview = KeyboardCharacterPreview.usesKeyboardKitPopup && Prefs.keyPreview
+        if kb.isCharacterPreviewEnabled != showsCharacterPreview {
+            kb.isCharacterPreviewEnabled = showsCharacterPreview
         }
         if kb.isCapsLockShortcutEnabled != Prefs.capsLock {
             kb.isCapsLockShortcutEnabled = Prefs.capsLock
@@ -298,8 +293,28 @@ class KeyboardViewController: KeyboardInputViewController {
         } else if proxy.smartDashesType != .no, text == "-", before.hasSuffix("-") {
             proxy.deleteBackward()
             insertion = "—"
+        } else if Self.shouldDeleteSpaceBeforePunctuation(
+            text, before: before, selectedText: proxy.selectedText)
+        {
+            proxy.deleteBackward()
         }
         super.insertText(insertion)
+    }
+
+    private static let attachedPunctuation = Set(".,!?:;…)]}")
+
+    static func shouldDeleteSpaceBeforePunctuation(
+        _ text: String, before: String, selectedText: String?
+    ) -> Bool {
+        guard selectedText?.isEmpty != false,
+            text.count == 1,
+            let punctuation = text.first,
+            attachedPunctuation.contains(punctuation),
+            before.hasSuffix(" ")
+        else { return false }
+
+        let trailingWord = before.dropLast().reversed().prefix { $0.isLetter || $0.isNumber }
+        return trailingWord.contains { $0.isLetter }
     }
 
     private func pollPasteboard() {

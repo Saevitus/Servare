@@ -1,4 +1,5 @@
 import KeyboardKit
+import ServāreCore
 import UIKit
 
 final class TypingActions: StandardKeyboardActionHandler {
@@ -61,6 +62,13 @@ final class TypingActions: StandardKeyboardActionHandler {
     }
 
     override func handle(_ gesture: Keyboard.Gesture, on action: KeyboardAction) {
+        if !KeyboardCharacterPreview.usesKeyboardKitPopup, case .character(let character) = action {
+            if gesture == .press, Prefs.keyPreview {
+                search?.previewedCharacter = character
+            } else if search?.previewedCharacter == character {
+                search?.previewedCharacter = nil
+            }
+        }
         if search?.isSearching == true {
             switch action {
             case .character, .text, .space, .backspace, .primary:
