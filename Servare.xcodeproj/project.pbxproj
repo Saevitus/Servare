@@ -523,7 +523,7 @@
 				CODE_SIGN_ENTITLEMENTS = "ServareIOS/Servare.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = DBJ5TD59FK;
 				ENABLE_PREVIEWS = NO;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -540,7 +540,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it";
 				PRODUCT_MODULE_NAME = "ServāreIOS";
 				PRODUCT_NAME = ServareIOS;
@@ -563,7 +563,7 @@
 				CODE_SIGN_ENTITLEMENTS = "ServareIOS/Servare.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = DBJ5TD59FK;
 				ENABLE_PREVIEWS = NO;
@@ -581,7 +581,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it";
 				PRODUCT_MODULE_NAME = "ServāreIOS";
 				PRODUCT_NAME = ServareIOS;
@@ -602,7 +602,7 @@
 				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareNotification/ServareNotification.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = DBJ5TD59FK;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = ServareIOS/Extensions/ServareNotification/Info.plist;
@@ -614,7 +614,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItNotification";
 				PRODUCT_MODULE_NAME = "ServāreNotification";
 				PRODUCT_NAME = ServareNotification;
@@ -635,7 +635,7 @@
 				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareNotification/ServareNotification.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = DBJ5TD59FK;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -648,7 +648,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItNotification";
 				PRODUCT_MODULE_NAME = "ServāreNotification";
 				PRODUCT_NAME = ServareNotification;
@@ -669,7 +669,7 @@
 				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareShare/ServareShare.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = DBJ5TD59FK;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = ServareIOS/Extensions/ServareShare/Info.plist;
@@ -681,7 +681,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItShare";
 				PRODUCT_MODULE_NAME = "ServāreShare";
 				PRODUCT_NAME = ServareShare;
@@ -702,7 +702,7 @@
 				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareShare/ServareShare.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = DBJ5TD59FK;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -715,7 +715,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItShare";
 				PRODUCT_MODULE_NAME = "ServāreShare";
 				PRODUCT_NAME = ServareShare;
@@ -738,7 +738,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_TESTABILITY = YES;
@@ -761,7 +761,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/ServareCore/RustCoreFFI.xcframework/macos-arm64/librust_core.a\"",
@@ -798,7 +798,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
@@ -821,7 +821,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/ServareCore/RustCoreFFI.xcframework/macos-arm64/librust_core.a\"",
@@ -856,7 +856,7 @@
 				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareKeyboard/ServareKeyboard.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = DBJ5TD59FK;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = ServareIOS/Extensions/ServareKeyboard/Info.plist;
@@ -868,7 +868,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItKeyboard";
 				PRODUCT_MODULE_NAME = "ServāreKeyboard";
 				PRODUCT_NAME = ServareKeyboard;
@@ -893,7 +893,7 @@
 				CODE_SIGN_ENTITLEMENTS = ServareIOS/Extensions/ServareKeyboard/ServareKeyboard.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = DBJ5TD59FK;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -906,7 +906,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "saevitus.Saev-it.SaevItKeyboard";
 				PRODUCT_MODULE_NAME = "ServāreKeyboard";
 				PRODUCT_NAME = ServareKeyboard;
